@@ -1,29 +1,27 @@
 {
-  "version": "0.1.4",
-  "published_at": "2026-12-29T14:01:13+08:00",
+  "version": "0.1.5",
+  "published_at": "2026-12-30T00:40:44+08:00",
   "notes": [
-    "根治小红书登录窗口自动清 Cookie 导致已登录会话被刷新踢出的问题（仅手动点击清除凭证时清理）",
-    "全面适配小红书 SPA 无刷新手机验证码登录与扫码登录，自动同步 WebView2 真实 User-Agent 并写入 10 分钟防踢号状态缓存",
-    "完整保留分享链接与 xhslink.com 重定向中的 xsec_token/xsec_source 参数，新增本地 WebView2 已登录态回退提取",
-    "补齐小红书图文笔记全量高清图片（含实况图）双通道提取与一键批量下载（对齐抖音图文结构与命名）",
-    "严格拆分 [LOGIN_REQUIRED]、[RISK_CONTROL]、[NO_VIDEO_MEDIA]、[NOTE_UNAVAILABLE] 错误码，杜绝已登录时误弹未登录弹窗"
+    "内置默认自动更新源并精简「关于 DEM工具箱」界面，开箱一键检查更新（旧版空配置自动平滑兼容，无需手动填写地址）",
+    "对接 GitHub Releases 正式分发仓库并切换纯 ASCII 发布包文件名（DEMToolbox-v0.1.5-Setup.exe / Patch.exe），彻底避免直链转码失效",
+    "抖音与小红书图文批量下载自动将静态 .webp 转为高画质 .jpg 并清理原临时文件，动图与异常场景安全回退不丢图"
   ],
   "patch": {
-    "url": "https://github.com/<GITHUB_OWNER>/<GITHUB_REPO>/releases/download/v0.1.4/DEM工具箱-v0.1.4-Patch.exe",
-    "sha256": "075081402917870a685d2a89be90b434c3606d9e0092172325da260d8636531a",
-    "size": 25821837,
-    "filename": "DEM工具箱-v0.1.4-Patch.exe",
+    "url": "https://github.com/c301241989-netizen/dem-toolbox-release/releases/download/v0.1.5/DEMToolbox-v0.1.5-Patch.exe",
+    "sha256": "95049ba3696a31d858a2031b297fcd1dbbe5d13fc1539e02b97dfc5955458c74",
+    "size": 25827454,
+    "filename": "DEMToolbox-v0.1.5-Patch.exe",
     "fallback_urls": [
-      "https://ghfast.top/https://github.com/<GITHUB_OWNER>/<GITHUB_REPO>/releases/download/v0.1.4/DEM工具箱-v0.1.4-Patch.exe"
+      "https://ghfast.top/https://github.com/c301241989-netizen/dem-toolbox-release/releases/download/v0.1.5/DEMToolbox-v0.1.5-Patch.exe"
     ]
   },
   "full": {
-    "url": "https://github.com/<GITHUB_OWNER>/<GITHUB_REPO>/releases/download/v0.1.4/DEM工具箱-v0.1.4-Setup.exe",
-    "sha256": "adc7dd89eb24b6ed3d48ef509690eddc66b4c04ce4edda412e898ecb5f80411a",
-    "size": 155568929,
-    "filename": "DEM工具箱-v0.1.4-Setup.exe",
+    "url": "https://github.com/c301241989-netizen/dem-toolbox-release/releases/download/v0.1.5/DEMToolbox-v0.1.5-Setup.exe",
+    "sha256": "04dfc101f11a560428a57f38c81898dcdeba55feb3958613c6b9dc7bff55524b",
+    "size": 155591614,
+    "filename": "DEMToolbox-v0.1.5-Setup.exe",
     "fallback_urls": [
-      "https://ghfast.top/https://github.com/<GITHUB_OWNER>/<GITHUB_REPO>/releases/download/v0.1.4/DEM工具箱-v0.1.4-Setup.exe"
+      "https://ghfast.top/https://github.com/c301241989-netizen/dem-toolbox-release/releases/download/v0.1.5/DEMToolbox-v0.1.5-Setup.exe"
     ]
   },
   "fallback_urls": []
